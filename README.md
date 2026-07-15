@@ -1,7 +1,7 @@
 # MAI Chat Client (Go)
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/yourusername/mai-chat-client.svg)](https://pkg.go.dev/github.com/yourusername/mai-chat-client)
-[![Go Report Card](https://goreportcard.com/badge/github.com/yourusername/mai-chat-client)](https://goreportcard.com/report/github.com/yourusername/mai-chat-client)
+[![Go Reference](https://pkg.go.dev/badge/github.com/nutthapong-nt/mai-chat-client.svg)](https://pkg.go.dev/github.com/nutthapong-nt/mai-chat-client)
+[![Go Report Card](https://goreportcard.com/badge/github.com/nutthapong-nt/mai-chat-client)](https://goreportcard.com/report/github.com/nutthapong-nt/mai-chat-client)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Go client library สำหรับใช้งาน **MAI Chat API** อย่างง่าย รวดเร็ว และปลอดภัย ออกแบบมาเพื่อให้นักพัฒนา Go สามารถ integrate ระบบแชท AI เข้ากับโปรเจคของตนได้ทันทีโดยไม่ต้องกังวลเรื่องการจัดการ Token, HTTP Request หรือ Error Handling ที่ซับซ้อน
@@ -20,13 +20,13 @@ Go client library สำหรับใช้งาน **MAI Chat API** อย�
 ### วิธีที่ 1: ใช้ Go Modules (แนะนำ)
 
 ```bash
-go get github.com/yourusername/mai-chat-client
+go get github.com/nutthapong-nt/mai-chat-client
 ```
 
 ### วิธีที่ 2: Clone และ Build เอง
 
 ```bash
-git clone https://github.com/yourusername/mai-chat-client.git
+git clone https://github.com/nutthapong-nt/mai-chat-client.git
 cd mai-chat-client
 go build ./...
 ```
@@ -48,7 +48,7 @@ import (
     "fmt"
     "log"
 
-    "github.com/yourusername/mai-chat-client/client"
+    "github.com/nutthapong-nt/mai-chat-client/client"
 )
 
 func main() {
@@ -77,7 +77,7 @@ import (
     "fmt"
     "log"
 
-    "github.com/yourusername/mai-chat-client/client"
+    "github.com/nutthapong-nt/mai-chat-client/client"
 )
 
 func main() {
@@ -119,7 +119,7 @@ import (
     "fmt"
     "log"
 
-    "github.com/yourusername/mai-chat-client/client"
+    "github.com/nutthapong-nt/mai-chat-client/client"
 )
 
 func main() {
@@ -169,7 +169,7 @@ import (
     "net/http"
     "time"
 
-    "github.com/yourusername/mai-chat-client/client"
+    "github.com/nutthapong-nt/mai-chat-client/client"
 )
 
 func main() {
@@ -396,7 +396,7 @@ cli.SetMAIToken("new_mai_token_456")
 import (
     "net/http"
     "time"
-    "github.com/yourusername/mai-chat-client/client"
+    "github.com/nutthapong-nt/mai-chat-client/client"
 )
 
 customClient := &http.Client{
@@ -532,7 +532,7 @@ package client_test
 
 import (
     "testing"
-    "github.com/yourusername/mai-chat-client/client"
+    "github.com/nutthapong-nt/mai-chat-client/client"
 )
 
 func TestIsTokenValid(t *testing.T) {
